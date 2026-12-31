@@ -1,6 +1,7 @@
-import { HashRouter, Routes, Route, Navigate } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { Suspense, lazy } from "react";
 import Layout from "./layout/Layout";
+import RouteSEO from "./components/RouteSEO";
 
 // ✅ Lazy load all pages
 const Home = lazy(() => import("./pages/Home"));
@@ -29,7 +30,8 @@ const StudentDashboard = lazy(() => import("./pages/StudentDashboard"));
 
 function App() {
   return (
-    <HashRouter>
+    <BrowserRouter>
+      <RouteSEO />
       <ScrollToTop />
       <Suspense
         fallback={
@@ -50,7 +52,7 @@ function App() {
             <Route path="it-project" element={<ITProject />} />
             <Route path="service" element={<Service />} />
             <Route path="it-career" element={<Career />} />
-            <Route path="career" element={<Career />} />
+            <Route path="career" element={<Navigate to="/it-career" replace />} />
             <Route path="non-it-work" element={<NonITWork />} />
             <Route path="events" element={<Events />} />
             <Route path="faq" element={<FAQ />} />
@@ -69,7 +71,7 @@ function App() {
           </Route>
         </Routes>
       </Suspense>
-    </HashRouter>
+    </BrowserRouter>
   );
 }
 

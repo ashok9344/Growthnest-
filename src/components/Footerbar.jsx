@@ -55,7 +55,7 @@ const itSolutions = [
 
 const academyLinks = [
   { name: "Data Entry & Image Analysis", path: "/non-it-work" },
-  { name: "IT Engineering Careers", path: "/career" },
+  { name: "IT Engineering Careers", path: "/it-career" },
   { name: "Client Case Studies", path: "/it-project" },
   { name: "Tech Hackathons & MoUs", path: "/events" },
   { name: "Frequently Asked Questions", path: "/faq" },

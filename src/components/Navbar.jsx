@@ -36,6 +36,7 @@ const Navbar = () => {
         expanded={expanded}
         onToggle={(isExpanded) => setExpanded(isExpanded)}
         className="custom-navbar"
+        aria-label="Main navigation"
       >
         <Container fluid className="px-2 px-md-3">
           {/* Brand Logo & Title */}

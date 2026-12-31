@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /student-dashboard
+Disallow: /student-login
 
 Sitemap: https://www.growthnesttechsolution.in/sitemap.xml
